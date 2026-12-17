@@ -1,14 +1,22 @@
 {
  "updated": "2026-12-17",
- "live_postings": 3584,
- "employers": 1308,
- "avg_age_days": 46.6,
- "median_age_days": 20.0,
- "pct_over_60d": 24.9,
- "quarantined": 208,
- "quarantine_rate": 0.0549,
- "postings_published": 3584,
+ "live_postings": 4226,
+ "employers": 1601,
+ "avg_age_days": 49.4,
+ "median_age_days": 26.0,
+ "pct_over_60d": 25.8,
+ "quarantined": 16,
+ "quarantine_rate": 0.0195,
+ "postings_published": 4226,
  "matcher_precision": null,
  "matcher_recall": null,
- "desc_truncated_pct": 98.8
+ "desc_truncated_pct": 99.5,
+ "api_calls": 0,
+ "countries": [
+  "de",
+  "ch"
+ ],
+ "upstream_updated": "2026-12-17",
+ "swe_updated": "2026-11-27",
+ "swe_postings": 803
 }

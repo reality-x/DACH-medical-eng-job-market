@@ -1,6 +1,6 @@
 <div align="center">
 
-# What's up with the AI/Data job market in Austria, Germany and Switzerland?
+# What's up with the AI, Data and Software Engineering job market in Austria, Germany and Switzerland?
 
 [![tests](https://img.shields.io/github/actions/workflow/status/Chrisinho8/DACH-data-job-market/tests.yml?branch=main&label=tests&labelColor=221F1A&color=6FA37F&style=flat-square)](https://github.com/Chrisinho8/DACH-data-job-market/actions/workflows/tests.yml)
 [![live postings](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FChrisinho8%2FDACH-data-job-market%2Fmain%2Fdocs%2Fdata%2Fmeta.json&query=%24.live_postings&label=live%20postings&labelColor=221F1A&color=E3A23F&style=flat-square&cacheSeconds=1800)](https://Chrisinho8.github.io/DACH-data-job-market/)
@@ -9,7 +9,7 @@
 
 </div>
 
-A daily snapshot of the DACH AI/data-job market: **3,500+ live postings from 1,500+ employers** across Germany, Austria and Switzerland. Every day at 08:00 UTC+2 a Databricks pipeline queries the Adzuna API for 18 AI/data related job titles in all three countries, deduplicates and classifies the results through a bronze/silver/gold Delta Lake. It then gets scanned against a curated 71-term skills dictionary and published to a static GitHub Page.
+A daily snapshot of the DACH AI, data and software-engineering job market: **3,500+ live postings from 1,500+ employers** across Germany, Austria and Switzerland. Every day at 08:00 UTC+2 a Databricks pipeline queries the Adzuna API for 21 AI, data and software-engineering job titles in all three countries, deduplicates and classifies the results through a bronze/silver/gold Delta Lake. It then gets scanned against a curated 87-term skills dictionary and published to a static GitHub Page.
 
 ## How the tracker might help you
 
@@ -40,13 +40,15 @@ Demo of 06/11/2026
 
 
  
-## Scope: what counts as a AI/Data job
+## Scope: what counts as an AI, Data or Software Engineering job
 
 **Data:** data engineer, data analyst, data scientist, data architect, analytics engineer, DWH / ETL, data governance, data consultant, BI developer.
 
 **AI:** AI engineer, GenAI / LLM, ML engineer, MLOps, AI consultant, AI research.
 
-**Excluded:**  Titles saying "AI"/"KI" and naming no role, Data centre infrastructure, General software, cloud and DevOps engineering, 
+**Software engineering:** software engineer, backend, frontend, fullstack, mobile, DevOps / cloud / SRE.
+
+**Excluded:**  Titles saying "AI"/"KI" and naming no role, Data centre infrastructure, Embedded / firmware and QA / test engineering, 
 Speculative applications.
 
 Note: Excluded rows land in `silver.excluded` so the decision stays auditable.
@@ -54,7 +56,7 @@ Note: Excluded rows land in `silver.excluded` so the decision stays auditable.
 ## Architecture of the pipeline
 
 ```
-Adzuna API              de · at · ch, 16 job titles
+Adzuna API              de · at · ch, 21 job titles   (GitHub Actions port: de · ch)
     │
     ▼
 Unity Catalog volume    raw JSON cached, one file per query
@@ -92,6 +94,30 @@ GitHub Pages            static site, no backend
 
 ## Running it yourself
 
+### Option 1: GitHub Actions (no Databricks)
+
+`src/pipeline.py` merges two sources and rebuilds every `docs/data/*.json` file the site reads:
+
+- **AI and data postings** come from the [upstream tracker](https://chrisinho8.github.io/DACH-data-job-market/) by Christoph Ruckensteiner (MIT): its published `docs/data/postings.json`, already classified. Fetching it costs no Adzuna calls.
+- **Software engineering postings** come from this repo's own Adzuna queries (9 titles, Germany and Switzerland), stored in `state/swe_postings.json`.
+
+`.github/workflows/pipeline.yml` runs in two modes:
+
+| Trigger | Budget | What it does |
+|---|---|---|
+| Daily at 06:00 UTC | 0 calls | Fresh upstream AI/data + the stored SWE snapshot, ages moved forward |
+| Actions → pipeline → Run workflow | 25 calls (default) | Also refreshes the SWE snapshot |
+
+25 calls is the Adzuna free tier's monthly allowance: page 1 of all 18 SWE queries plus 7 deeper German pages, about 500–1,000 SWE postings. The script waits 13 s between calls to stay under the free tier's 5 calls/minute (`CALL_PACE` variable to change it).
+
+Setup: add `ADZUNA_APP_ID` and `ADZUNA_APP_KEY` under **Settings → Secrets and variables → Actions**, then run the workflow manually once.
+
+Austria is left out on both sides so every country carries every role group. SWE figures are as old as the last manual run (`swe_updated` in `meta.json`), while AI/data refresh daily. Upstream rows carry no salary, so "% with salary" is computed over the SWE rows only.
+
+The title rules in `src/classify.py` are copied from `notebooks/03_silver_clean.py`. Change both together; `tests/test_classify.py` checks them.
+
+### Option 2: Databricks
+
 1. Get an `app_id` and `app_key` from `developer.adzuna.com`.
 2. Create a Databricks workspace (Free Edition is enough) and run `notebooks/setup_uc.py` to create the catalog, schemas and volumes.
 3. Put credentials in the `conf` volume, outside this repo:
@@ -126,3 +152,4 @@ MIT. The underlying job data belongs to Adzuna and its source boards.
 ---
 
 <p align="center">Built by <b>Christoph Ruckensteiner</b> · <a href="https://www.linkedin.com/in/cruckensteiner112">LinkedIn</a> · <a href="https://github.com/Chrisinho8">GitHub</a></p>
+<p align="center">Software engineering edition by <b>Shahriar Yazdipour</b> · <a href="https://yazdipour.com/">yazdipour.com</a> · <a href="https://github.com/yazdipour">GitHub</a></p>

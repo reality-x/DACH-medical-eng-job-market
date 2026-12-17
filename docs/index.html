@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DACH Data Job Market Tracker · Christoph Ruckensteiner</title>
+<title>DACH Data Job Market Tracker · Christoph Ruckensteiner &amp; Shahriar Yazdipour</title>
 <meta name="description"
-      content="Daily tracker of AI and data job postings in Germany,
-               Austria and Switzerland, built by Christoph Ruckensteiner
+      content="Daily tracker of AI, data and software engineering job postings in Germany,
+               Austria and Switzerland, built by Christoph Ruckensteiner and Shahriar Yazdipour
                on a Databricks and Delta Lake pipeline.">
-<meta name="author" content="Christoph Ruckensteiner">
+<meta name="author" content="Christoph Ruckensteiner, Shahriar Yazdipour">
 <link rel="canonical" href="https://chrisinho8.github.io/DACH-data-job-market/">
 <meta property="og:title"
-      content="DACH Data Job Market Tracker by Christoph Ruckensteiner">
+      content="DACH Data Job Market Tracker by Christoph Ruckensteiner and Shahriar Yazdipour">
 <meta property="og:description"
-      content="AI and data job postings in Germany, Austria and
+      content="AI, data and software engineering job postings in Germany, Austria and
                Switzerland, tracked daily.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://chrisinho8.github.io/DACH-data-job-market/assets/og.png">
@@ -39,21 +39,28 @@
                      "PySpark", "SQL", "Python"]
     },
     {
+      "@type": "Person",
+      "@id": "https://yazdipour.com/#shahriar",
+      "name": "Shahriar Yazdipour",
+      "url": "https://yazdipour.com/",
+      "sameAs": ["https://github.com/yazdipour"]
+    },
+    {
       "@type": "WebSite",
       "@id": "https://chrisinho8.github.io/DACH-data-job-market/#website",
       "url": "https://chrisinho8.github.io/DACH-data-job-market/",
       "name": "DACH Data Job Market Tracker",
       "inLanguage": "en",
-      "author": { "@id": "https://chrisinho8.github.io/DACH-data-job-market/#christoph" },
-      "creator": { "@id": "https://chrisinho8.github.io/DACH-data-job-market/#christoph" }
+      "author": [{ "@id": "https://chrisinho8.github.io/DACH-data-job-market/#christoph" }, { "@id": "https://yazdipour.com/#shahriar" }],
+      "creator": [{ "@id": "https://chrisinho8.github.io/DACH-data-job-market/#christoph" }, { "@id": "https://yazdipour.com/#shahriar" }]
     },
     {
       "@type": "Dataset",
       "@id": "https://chrisinho8.github.io/DACH-data-job-market/#dataset",
       "name": "DACH AI and Data Job Market Tracker",
-      "description": "Daily snapshots of AI and data job postings in Germany, Austria and Switzerland from the Adzuna API, classified into 15 roles and aggregated through a Databricks and Delta Lake pipeline by Christoph Ruckensteiner.",
+      "description": "Daily snapshots of AI, data and software engineering job postings in Germany, Austria and Switzerland from the Adzuna API, classified into 21 roles and aggregated through a Databricks and Delta Lake pipeline by Christoph Ruckensteiner.",
       "url": "https://chrisinho8.github.io/DACH-data-job-market/",
-      "creator": { "@id": "https://chrisinho8.github.io/DACH-data-job-market/#christoph" },
+      "creator": [{ "@id": "https://chrisinho8.github.io/DACH-data-job-market/#christoph" }, { "@id": "https://yazdipour.com/#shahriar" }],
       "isAccessibleForFree": true,
       "spatialCoverage": ["Germany", "Austria", "Switzerland"],
       "temporalCoverage": "2026-07-29/..",
@@ -93,20 +100,38 @@
 
   /* map: Natural Earth borders on a pale sea, as in the results report */
   .map-plot{border-radius:14px;overflow:hidden;border:1px solid var(--line);
-            background:#EAF0F2;line-height:0}
-  #map{width:100%;height:auto;display:block}
+            background:#EAF0F2;line-height:0;position:relative}
+  #map{width:100%;height:auto;display:block;--k:1;
+       touch-action:pan-x pan-y;user-select:none;-webkit-user-select:none}
+  #map.zoomed{cursor:grab;touch-action:none}
+  #map.zoomed:active{cursor:grabbing}
+  .mapzoom{position:absolute;top:10px;right:10px;display:flex;
+    flex-direction:column;border:1px solid var(--line);border-radius:10px;
+    overflow:hidden;background:#FFFDF9;box-shadow:0 1px 3px rgba(34,31,26,.08)}
+  .mapzoom button{width:34px;height:34px;border:0;background:transparent;
+    font:600 18px/1 "Inter",system-ui,sans-serif;color:var(--ink);
+    cursor:pointer;display:grid;place-items:center;padding:0}
+  .mapzoom button + button{border-top:1px solid var(--line)}
+  .mapzoom button:hover:not(:disabled){background:#F6EFE3}
+  .mapzoom button:disabled{color:#C9C1B3;cursor:default}
+  .mapzoom button:focus-visible{outline:2px solid var(--coral);outline-offset:-2px}
+  .mapzoom-hint{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    background:rgba(34,31,26,.78);color:#fff;font:600 13px/1.3 "Inter",system-ui,sans-serif;
+    padding:8px 14px;border-radius:99px;pointer-events:none;opacity:0;
+    transition:opacity .2s;white-space:nowrap}
+  .mapzoom-hint.show{opacity:1}
   #map .nb{fill:#F3EEE6;stroke:#E3D9CA;stroke-width:.8;
            vector-effect:non-scaling-stroke}
   #map .dach{stroke:#CBBDA7;stroke-width:1;vector-effect:non-scaling-stroke}
   #map .lake{fill:#DCE6EA;stroke:#C9D7DD;stroke-width:.6;
              vector-effect:non-scaling-stroke}
-  #map .clab{font:700 12px "Inter",system-ui,sans-serif;letter-spacing:.2em;
+  #map .clab{font:700 calc(12px / var(--k)) "Inter",system-ui,sans-serif;letter-spacing:.2em;
              fill:#ADA393;pointer-events:none}
   #map .bub{stroke:#FFFFFF;stroke-width:.8;vector-effect:non-scaling-stroke;
             cursor:pointer;transition:fill-opacity .12s}
   #map .bub:hover{fill-opacity:.92;stroke:#221F1A;stroke-width:1.6}
-  #map .lbl{font:650 13.5px "Inter",system-ui,sans-serif;fill:#221F1A;
-            paint-order:stroke;stroke:#FFFFFF;stroke-width:3.4px;
+  #map .lbl{font:650 calc(13.5px / var(--k)) "Inter",system-ui,sans-serif;fill:#221F1A;
+            paint-order:stroke;stroke:#FFFFFF;stroke-width:calc(3.4px / var(--k));
             stroke-linejoin:round;pointer-events:none}
 
 
@@ -587,7 +612,7 @@
 
 <nav class="topnav">
   <div class="wrap navwrap">
-    <a class="brand" href="#overview">DACH AI/Data job market</a>
+    <a class="brand" href="#overview">DACH AI/Data/SWE job market</a>
     <div class="navlinks">
       <a href="#geo">Map</a>
       <a href="#postings-section">Postings</a>
@@ -603,7 +628,7 @@
   <div class="wrap">
     <div class="titlerow">
       <h1>What's up with the
-          AI/data job market in the DACH region?</h1>
+          AI, data and software job market in the DACH region?</h1>
       <img class="hdmark" src="assets/dach.svg"
            alt="Map of Germany, Austria and Switzerland"
            width="150" height="182" loading="eager"
@@ -644,6 +669,8 @@
         stroke-width="1.8" stroke-linejoin="round"
         d="M5.5 7.5h13v9h-13zM5.9 7.9 12 12.6l6.1-4.7"/></svg><span
         class="sr-only">Email</span></a>
+      &middot; with <a href="https://yazdipour.com/" target="_blank"
+                       rel="noopener">Shahriar Yazdipour</a>
     </p>
   </div>
 </header>
@@ -1113,8 +1140,9 @@
  
       <li><strong>Entry programmes are excluded</strong> (Ausbildung,
           duales Studium, Werkstudent, Praktikum, Trainee), along with
-          Controlling and finance roles and data-centre infrastructure
-          jobs pulled in by keyword search.</li>
+          Controlling and finance roles, data-centre infrastructure,
+          and embedded/firmware and QA/test engineering jobs pulled in
+          by keyword search.</li>
 
 
       <li><strong>Listings link out, they are not republished.</strong>
@@ -1160,6 +1188,8 @@
         stroke-width="1.8" stroke-linejoin="round"
         d="M5.5 7.5h13v9h-13zM5.9 7.9 12 12.6l6.1-4.7"/></svg><span
         class="sr-only">Email</span></a>
+      &middot; with <a href="https://yazdipour.com/" target="_blank"
+                       rel="noopener">Shahriar Yazdipour</a>
       &middot;
       Data from <a href="https://developer.adzuna.com"
                    target="_blank" rel="noopener">Adzuna</a>
@@ -1175,7 +1205,7 @@
 
 <div id="maptip" role="tooltip"></div>
 
-<script src="app.js?v=36"></script>
+<script src="app.js?v=37"></script>
 
 
 

@@ -1,0 +1,32 @@
+[
+ {
+  "role_family": "medtech r&d",
+  "skill": "ivdr",
+  "skill_category": "regulation",
+  "n_postings": 5,
+  "role_postings": 35,
+  "pct_role_postings": 14.3,
+  "avg_age_days": 23.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "medtech r&d",
+  "skill": "mdr",
+  "skill_category": "regulation",
+  "n_postings": 5,
+  "role_postings": 35,
+  "pct_role_postings": 14.3,
+  "avg_age_days": 23.6,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "role_family": "medtech r&d",
+  "skill": "risk_mgmt",
+  "skill_category": "practice",
+  "n_postings": 3,
+  "role_postings": 35,
+  "pct_role_postings": 8.6,
+  "avg_age_days": 22.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ }
+]

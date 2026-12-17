@@ -1,0 +1,416 @@
+[
+ {
+  "country": "ch",
+  "city": "zug",
+  "role_family": "medtech production",
+  "n_postings": 7,
+  "avg_age_days": 29.3,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "digital health consulting",
+  "n_postings": 6,
+  "avg_age_days": 23.2,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "digital health engineer",
+  "n_postings": 3,
+  "avg_age_days": 20.3,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "unknown",
+  "role_family": "digital health consulting",
+  "n_postings": 3,
+  "avg_age_days": 26.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "potsdam",
+  "role_family": "digital health consulting",
+  "n_postings": 2,
+  "avg_age_days": 24.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "berlin",
+  "role_family": "digital health consulting",
+  "n_postings": 2,
+  "avg_age_days": 20.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "barnim",
+  "role_family": "digital health consulting",
+  "n_postings": 2,
+  "avg_age_days": 24.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "bremen",
+  "role_family": "ra specialist",
+  "n_postings": 2,
+  "avg_age_days": 21.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "unknown",
+  "role_family": "medtech service",
+  "n_postings": 2,
+  "avg_age_days": 24.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "unknown",
+  "role_family": "medtech sales",
+  "n_postings": 2,
+  "avg_age_days": 24.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "unknown",
+  "role_family": "medtech r&d",
+  "n_postings": 2,
+  "avg_age_days": 27.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "bern",
+  "role_family": "medtech service",
+  "n_postings": 2,
+  "avg_age_days": 27.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "medtech r&d",
+  "n_postings": 2,
+  "avg_age_days": 24.5,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "basel",
+  "role_family": "ra specialist",
+  "n_postings": 2,
+  "avg_age_days": 32.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "fuerstenfeldbruck",
+  "role_family": "ra manager",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "sankt wendel",
+  "role_family": "digital health consulting",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "mannheim",
+  "role_family": "ra manager",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "hochtaunuskreis",
+  "role_family": "digital health consulting",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "quality management",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "augsburg",
+  "role_family": "medtech software",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "berlin",
+  "role_family": "medtech r&d",
+  "n_postings": 1,
+  "avg_age_days": 22.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "rheinisch-bergischer kreis",
+  "role_family": "medtech software",
+  "n_postings": 1,
+  "avg_age_days": 22.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "rheinisch-bergischer kreis",
+  "role_family": "quality management",
+  "n_postings": 1,
+  "avg_age_days": 22.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "medtech service",
+  "n_postings": 1,
+  "avg_age_days": 22.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "wiesbaden",
+  "role_family": "digital health consulting",
+  "n_postings": 1,
+  "avg_age_days": 26.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "sankt wendel",
+  "role_family": "ra manager",
+  "n_postings": 1,
+  "avg_age_days": 26.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "visp",
+  "role_family": "ra manager",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "visp",
+  "role_family": "ra specialist",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "schaffhausen",
+  "role_family": "medtech service",
+  "n_postings": 1,
+  "avg_age_days": 22.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "zug",
+  "role_family": "digital health consulting",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "bern",
+  "role_family": "quality management",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "lausanne",
+  "role_family": "medtech r&d",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "basel",
+  "role_family": "quality management",
+  "n_postings": 1,
+  "avg_age_days": 26.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "schaffhausen",
+  "role_family": "digital health consulting",
+  "n_postings": 1,
+  "avg_age_days": 21.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "unknown",
+  "role_family": "medtech production",
+  "n_postings": 1,
+  "avg_age_days": 30.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "muenchen",
+  "role_family": "medtech service",
+  "n_postings": 1,
+  "avg_age_days": 25.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "clinical affairs",
+  "n_postings": 1,
+  "avg_age_days": 25.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "medtech sales",
+  "n_postings": 1,
+  "avg_age_days": 26.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "de",
+  "city": "unknown",
+  "role_family": "ra manager",
+  "n_postings": 1,
+  "avg_age_days": 27.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "unknown",
+  "role_family": "ra specialist",
+  "n_postings": 1,
+  "avg_age_days": 30.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "kanton tessin",
+  "role_family": "medtech production",
+  "n_postings": 1,
+  "avg_age_days": 28.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "zug",
+  "role_family": "medtech service",
+  "n_postings": 1,
+  "avg_age_days": 28.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "bern",
+  "role_family": "medtech software",
+  "n_postings": 1,
+  "avg_age_days": 30.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "bern",
+  "role_family": "medtech r&d",
+  "n_postings": 1,
+  "avg_age_days": 30.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "zug",
+  "role_family": "medtech sales",
+  "n_postings": 1,
+  "avg_age_days": 33.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ },
+ {
+  "country": "ch",
+  "city": "saane",
+  "role_family": "medtech service",
+  "n_postings": 1,
+  "avg_age_days": 33.0,
+  "pct_english": 100.0,
+  "pct_agency": 0.0
+ }
+]

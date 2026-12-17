@@ -1,4 +1,5 @@
 import datetime as dt
+import json
 import sys
 import pathlib
 
@@ -97,3 +98,19 @@ def test_only_software_roles_are_queried():
     # AI and data come from upstream; spending calls on them is waste
     assert len(PL.ROLES) == 9
     assert len(PL.COUNTRIES) * len(PL.ROLES) <= 25 - 5   # room for page 2
+
+
+def test_language_tables_count_only_that_language(tmp_path):
+    clean, _ = PL.silver([raw("Backend Developer"), raw("Data Engineer"),
+                          raw("AI Engineer")], TODAY)
+    for r, lang in zip(clean, ["en", "de", "de"]):
+        r["language"] = lang
+
+    PL.write_languages(clean, TODAY, tmp_path)
+
+    for lang, n in [("en", 1), ("de", 2)]:
+        roles = json.loads((tmp_path / lang / "role_breakdown.json").read_text())
+        hist = json.loads((tmp_path / lang / "history.json").read_text())
+        assert sum(r["n_postings"] for r in roles) == n
+        assert [h["value"] for h in hist
+                if h["metric"] == "live_postings"] == [n]

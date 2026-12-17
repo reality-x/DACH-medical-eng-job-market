@@ -2,41 +2,33 @@
  {
   "skill": "validation",
   "skill_category": "practice",
-  "n_postings": 4,
-  "pct_postings": 5.6,
-  "avg_age_days": 25.0,
-  "snapshot_date": "2026-12-17T00:00:00.000"
- },
- {
-  "skill": "python",
-  "skill_category": "tool",
   "n_postings": 2,
-  "pct_postings": 2.8,
-  "avg_age_days": 24.0,
+  "pct_postings": 3.0,
+  "avg_age_days": 4.5,
   "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
-  "skill": "gmp",
-  "skill_category": "regulation",
-  "n_postings": 2,
-  "pct_postings": 2.8,
-  "avg_age_days": 28.0,
-  "snapshot_date": "2026-12-17T00:00:00.000"
- },
- {
-  "skill": "dicom",
+  "skill": "samd",
   "skill_category": "health_it",
   "n_postings": 1,
-  "pct_postings": 1.4,
-  "avg_age_days": 20.0,
+  "pct_postings": 1.5,
+  "avg_age_days": 7.0,
   "snapshot_date": "2026-12-17T00:00:00.000"
  },
  {
-  "skill": "design_control",
+  "skill": "audits",
   "skill_category": "practice",
   "n_postings": 1,
-  "pct_postings": 1.4,
-  "avg_age_days": 28.0,
+  "pct_postings": 1.5,
+  "avg_age_days": 5.0,
+  "snapshot_date": "2026-12-17T00:00:00.000"
+ },
+ {
+  "skill": "vigilance",
+  "skill_category": "practice",
+  "n_postings": 1,
+  "pct_postings": 1.5,
+  "avg_age_days": 5.0,
   "snapshot_date": "2026-12-17T00:00:00.000"
  }
 ]

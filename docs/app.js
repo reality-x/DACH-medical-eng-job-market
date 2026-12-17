@@ -214,6 +214,23 @@ const _got = {};
 const get = f => _got[f] || (_got[f] =
   fetch(`data/${f}.json`).then(r => r.json()).catch(() => null));
 
+const LANG = ["en", "de"].find(
+  l => l === new URLSearchParams(location.search).get("lang")) || "";
+const getL = f => get(LANG ? `${LANG}/${f}` : f);
+
+document.querySelectorAll("#langpick button").forEach(b => {
+  b.setAttribute("aria-pressed", b.dataset.l === LANG);
+  b.addEventListener("click", () => {
+    location.href = (b.dataset.l ? `?lang=${b.dataset.l}` : location.pathname)
+      + "#langbox";
+  });
+});
+if (LANG) document.querySelectorAll(
+    "#trend-section h2, #newposts-section h2, " +
+    "#sktrend-section h2, #movers-section h2")
+  .forEach(h => h.insertAdjacentHTML(
+    "beforeend", ' <span class="flag">all languages</span>'));
+
 const cyc = i => CATS[i % CATS.length];
 const cap = s => String(s).charAt(0).toUpperCase() + String(s).slice(1);
 
@@ -1623,7 +1640,7 @@ const nk = s => String(s)
     });
   }
 
-  Promise.all([get("city_role_breakdown"), get("city_breakdown")])
+  Promise.all([getL("city_role_breakdown"), getL("city_breakdown")])
     .then(([cr, cb]) => {
       if (cr && cr.length && cr[0].role_family !== undefined) {
         byRole = {};
@@ -1646,7 +1663,7 @@ const nk = s => String(s)
 })();
 
 /* ---------------- roles ---------------- */
-get("role_breakdown").then(all => {
+getL("role_breakdown").then(all => {
   if (!all || !all.length) return;
   const d = live(all);
   if (!d.length) return;
@@ -2039,7 +2056,8 @@ function openPostings(filter) {
 get("postings").then(d => {
   if (!Array.isArray(d) || !d.length) return;
 
-  POSTINGS = d.filter(r => r.url && isLive(r.role_family));
+  POSTINGS = d.filter(r => r.url && isLive(r.role_family) &&
+                           (!LANG || r.language === LANG));
   if (!POSTINGS.length) return;
 
   $p("postings-section").hidden = false;
@@ -2576,7 +2594,7 @@ get("history").then(h => {
     }
   });
 
-  Promise.all([get("skill_by_role"), get("skill_demand")])
+  Promise.all([getL("skill_by_role"), getL("skill_demand")])
     .then(([sr, sd]) => {
       const hasRoles = sr && sr.length && sr[0].role_family !== undefined;
       if (!hasRoles && (!sd || !sd.length)) return;
@@ -2833,7 +2851,7 @@ get("history").then(h => {
 
   let chart = null;
 
-  Promise.all([get("city_breakdown"), get("city_role_breakdown")])
+  Promise.all([getL("city_breakdown"), getL("city_role_breakdown")])
     .then(([cb, cr]) => {
       if (!cb || !cb.length) return;
 

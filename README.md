@@ -96,7 +96,7 @@ GitHub Pages            static site, no backend
 
 ### Option 1: GitHub Actions (no Databricks)
 
-`src/pipeline.py` merges two sources and rebuilds every `docs/data/*.json` file the site reads:
+`src/pipeline.py` merges two sources and rebuilds every `docs/data/*.json` file the site reads, plus English-only and German-only tables in `docs/data/en/` and `docs/data/de/` for the language buttons:
 
 - **AI and data postings** come from the [upstream tracker](https://chrisinho8.github.io/DACH-data-job-market/) by Christoph Ruckensteiner (MIT): its published `docs/data/postings.json`, already classified. Fetching it costs no Adzuna calls.
 - **Software engineering postings** come from this repo's own Adzuna queries (9 titles, Germany and Switzerland), stored in `state/swe_postings.json`.

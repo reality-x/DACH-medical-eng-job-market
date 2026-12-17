@@ -71,6 +71,8 @@ PACE = float(os.environ.get("CALL_PACE", 13))
 RETRIES = 6
 STALE_MIN_POSTINGS = 5
 FAMILY_MIN = 50        # skill tables skip thinner families
+LANG_TABLES = ["role_breakdown", "city_breakdown", "city_role_breakdown",
+               "skill_demand", "skill_by_role"]
 SKILL_MIN = 3
 
 ISO = "%Y-%m-%dT00:00:00.000"
@@ -542,12 +544,27 @@ def update_registry(P, today):
 # main
 # --------------------------------------------------------------------------
 
-def write(name, obj, compact=False):
+def write(name, obj, compact=False, out=None):
     body = json.dumps(obj, ensure_ascii=False,
                       indent=None if compact else 1,
                       separators=(",", ":") if compact else None)
-    (OUT / f"{name}.json").write_text(body)
+    ((out or OUT) / f"{name}.json").write_text(body)
     print(f"  wrote {name}.json ({len(body) / 1024:.1f} KB)")
+
+
+def write_languages(P, today, out_dir):
+    for lang in ("en", "de"):
+        rows = [r for r in P if r["language"] == lang]
+        if not rows:
+            continue
+        d = out_dir / lang
+        d.mkdir(parents=True, exist_ok=True)
+        g = gold(rows, today)
+        for name in LANG_TABLES:
+            write(name, g[name], out=d)
+        hist_path = d / "history.json"
+        old = json.loads(hist_path.read_text()) if hist_path.exists() else []
+        write("history", history(old, g, rows, today), out=d)
 
 
 def fetch_json(url):
@@ -689,6 +706,7 @@ def main():
 
     for name, obj in g.items():
         write(name, obj, compact=(name == "postings"))
+    write_languages(P, today, OUT)
 
     ms = g["market_summary"][0]
     trunc = [r["desc_truncated"] for r in P if r["desc_truncated"] is not None]

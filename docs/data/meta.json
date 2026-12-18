@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "live_postings": 287,
  "employers": 154,
- "avg_age_days": 2.4,
- "median_age_days": 1.0,
+ "avg_age_days": 3.4,
+ "median_age_days": 2.0,
  "pct_over_60d": 0.0,
  "quarantined": 5,
  "quarantine_rate": 0.0171,
  "postings_published": 287,
  "desc_truncated_pct": 96.9,
- "api_calls": 25,
+ "api_calls": 0,
  "countries": [
   "ch",
   "de"

@@ -3,7 +3,7 @@
   "country": "de",
   "city": "unknown",
   "n_postings": 16,
-  "avg_age_days": 5.1,
+  "avg_age_days": 6.1,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -11,7 +11,7 @@
   "country": "ch",
   "city": "unknown",
   "n_postings": 12,
-  "avg_age_days": 9.2,
+  "avg_age_days": 10.2,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -19,7 +19,7 @@
   "country": "de",
   "city": "berlin",
   "n_postings": 4,
-  "avg_age_days": 6.0,
+  "avg_age_days": 7.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -27,7 +27,7 @@
   "country": "ch",
   "city": "zug",
   "n_postings": 3,
-  "avg_age_days": 8.7,
+  "avg_age_days": 9.7,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -35,7 +35,7 @@
   "country": "ch",
   "city": "arlesheim",
   "n_postings": 3,
-  "avg_age_days": 11.3,
+  "avg_age_days": 12.3,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -43,7 +43,7 @@
   "country": "de",
   "city": "muenchen",
   "n_postings": 2,
-  "avg_age_days": 2.5,
+  "avg_age_days": 3.5,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -51,7 +51,7 @@
   "country": "de",
   "city": "rhein-kreis neuss",
   "n_postings": 2,
-  "avg_age_days": 3.5,
+  "avg_age_days": 4.5,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -59,7 +59,7 @@
   "country": "ch",
   "city": "imboden",
   "n_postings": 2,
-  "avg_age_days": 10.0,
+  "avg_age_days": 11.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -67,7 +67,7 @@
   "country": "ch",
   "city": "genf",
   "n_postings": 2,
-  "avg_age_days": 6.0,
+  "avg_age_days": 7.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -75,7 +75,7 @@
   "country": "de",
   "city": "hochtaunuskreis",
   "n_postings": 2,
-  "avg_age_days": 5.0,
+  "avg_age_days": 6.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -83,7 +83,7 @@
   "country": "ch",
   "city": "biel",
   "n_postings": 2,
-  "avg_age_days": 15.0,
+  "avg_age_days": 16.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -91,7 +91,7 @@
   "country": "de",
   "city": "emmendingen",
   "n_postings": 1,
-  "avg_age_days": 3.0,
+  "avg_age_days": 4.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -99,7 +99,7 @@
   "country": "de",
   "city": "koblenz",
   "n_postings": 1,
-  "avg_age_days": 3.0,
+  "avg_age_days": 4.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -107,7 +107,7 @@
   "country": "de",
   "city": "tirschenreuth",
   "n_postings": 1,
-  "avg_age_days": 3.0,
+  "avg_age_days": 4.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -115,7 +115,7 @@
   "country": "de",
   "city": "forchheim",
   "n_postings": 1,
-  "avg_age_days": 3.0,
+  "avg_age_days": 4.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -123,7 +123,7 @@
   "country": "de",
   "city": "duesseldorf",
   "n_postings": 1,
-  "avg_age_days": 2.0,
+  "avg_age_days": 3.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -131,7 +131,7 @@
   "country": "ch",
   "city": "kanton genf",
   "n_postings": 1,
-  "avg_age_days": 3.0,
+  "avg_age_days": 4.0,
   "pct_english": 100.0,
   "pct_agency": 100.0
  },
@@ -139,7 +139,7 @@
   "country": "ch",
   "city": "buelach",
   "n_postings": 1,
-  "avg_age_days": 9.0,
+  "avg_age_days": 10.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -147,7 +147,7 @@
   "country": "ch",
   "city": "emmental",
   "n_postings": 1,
-  "avg_age_days": 6.0,
+  "avg_age_days": 7.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -155,7 +155,7 @@
   "country": "ch",
   "city": "dietikon",
   "n_postings": 1,
-  "avg_age_days": 5.0,
+  "avg_age_days": 6.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -163,7 +163,7 @@
   "country": "ch",
   "city": "schaffhausen",
   "n_postings": 1,
-  "avg_age_days": 5.0,
+  "avg_age_days": 6.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -171,7 +171,7 @@
   "country": "ch",
   "city": "basel",
   "n_postings": 1,
-  "avg_age_days": 9.0,
+  "avg_age_days": 10.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -179,7 +179,7 @@
   "country": "ch",
   "city": "nyon",
   "n_postings": 1,
-  "avg_age_days": 5.0,
+  "avg_age_days": 6.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -187,7 +187,7 @@
   "country": "de",
   "city": "konstanz",
   "n_postings": 1,
-  "avg_age_days": 7.0,
+  "avg_age_days": 8.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -195,7 +195,7 @@
   "country": "de",
   "city": "wiesbaden",
   "n_postings": 1,
-  "avg_age_days": 7.0,
+  "avg_age_days": 8.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -203,7 +203,7 @@
   "country": "ch",
   "city": "visp",
   "n_postings": 1,
-  "avg_age_days": 16.0,
+  "avg_age_days": 17.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -211,7 +211,7 @@
   "country": "ch",
   "city": "saane",
   "n_postings": 1,
-  "avg_age_days": 14.0,
+  "avg_age_days": 15.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  },
@@ -219,7 +219,7 @@
   "country": "ch",
   "city": "lausanne",
   "n_postings": 1,
-  "avg_age_days": 15.0,
+  "avg_age_days": 16.0,
   "pct_english": 100.0,
   "pct_agency": 0.0
  }

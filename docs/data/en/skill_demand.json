@@ -4,31 +4,31 @@
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 3.0,
-  "avg_age_days": 7.5,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "avg_age_days": 8.5,
+  "snapshot_date": "2026-12-21T00:00:00.000"
  },
  {
   "skill": "samd",
   "skill_category": "health_it",
   "n_postings": 1,
   "pct_postings": 1.5,
-  "avg_age_days": 10.0,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "avg_age_days": 11.0,
+  "snapshot_date": "2026-12-21T00:00:00.000"
  },
  {
   "skill": "audits",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 1.5,
-  "avg_age_days": 8.0,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "avg_age_days": 9.0,
+  "snapshot_date": "2026-12-21T00:00:00.000"
  },
  {
   "skill": "vigilance",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 1.5,
-  "avg_age_days": 8.0,
-  "snapshot_date": "2026-12-20T00:00:00.000"
+  "avg_age_days": 9.0,
+  "snapshot_date": "2026-12-21T00:00:00.000"
  }
 ]

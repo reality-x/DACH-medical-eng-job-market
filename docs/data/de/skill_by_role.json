@@ -6,8 +6,8 @@
   "n_postings": 4,
   "role_postings": 30,
   "pct_role_postings": 13.3,
-  "avg_age_days": 9.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 10.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "medtech production",
@@ -16,8 +16,8 @@
   "n_postings": 4,
   "role_postings": 30,
   "pct_role_postings": 13.3,
-  "avg_age_days": 9.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 10.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "medtech production",
@@ -26,8 +26,8 @@
   "n_postings": 3,
   "role_postings": 30,
   "pct_role_postings": 10.0,
-  "avg_age_days": 6.7,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 7.7,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "quality management",
@@ -36,7 +36,7 @@
   "n_postings": 3,
   "role_postings": 20,
   "pct_role_postings": 15.0,
-  "avg_age_days": 7.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "avg_age_days": 8.0,
+  "snapshot_date": "2026-12-24T00:00:00.000"
  }
 ]

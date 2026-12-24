@@ -5,13 +5,13 @@
   "pct_of_ra": 35.2,
   "pct_of_market": 8.7,
   "employers": 17,
-  "avg_age_days": 9.4,
-  "median_age_days": 7,
+  "avg_age_days": 10.4,
+  "median_age_days": 8,
   "pct_over_60d": 0.0,
   "pct_junior": 0.0,
   "pct_english": 20.0,
   "pct_agency": 0.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ra manager",
@@ -19,13 +19,13 @@
   "pct_of_ra": 33.8,
   "pct_of_market": 8.4,
   "employers": 18,
-  "avg_age_days": 9.2,
-  "median_age_days": 7,
+  "avg_age_days": 10.2,
+  "median_age_days": 8,
   "pct_over_60d": 0.0,
   "pct_junior": 0.0,
   "pct_english": 25.0,
   "pct_agency": 0.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "ra specialist",
@@ -33,13 +33,13 @@
   "pct_of_ra": 19.7,
   "pct_of_market": 4.9,
   "employers": 10,
-  "avg_age_days": 6.9,
-  "median_age_days": 7,
+  "avg_age_days": 7.9,
+  "median_age_days": 8,
   "pct_over_60d": 0.0,
   "pct_junior": 0.0,
   "pct_english": 28.6,
   "pct_agency": 7.1,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "qa / ra",
@@ -47,13 +47,13 @@
   "pct_of_ra": 9.9,
   "pct_of_market": 2.4,
   "employers": 3,
-  "avg_age_days": 11.6,
-  "median_age_days": 12,
+  "avg_age_days": 12.6,
+  "median_age_days": 13,
   "pct_over_60d": 0.0,
   "pct_junior": 0.0,
   "pct_english": 0.0,
   "pct_agency": 0.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "snapshot_date": "2026-12-24T00:00:00.000"
  },
  {
   "role_family": "clinical affairs",
@@ -61,12 +61,12 @@
   "pct_of_ra": 1.4,
   "pct_of_market": 0.3,
   "employers": 1,
-  "avg_age_days": 7.0,
-  "median_age_days": 7,
+  "avg_age_days": 8.0,
+  "median_age_days": 8,
   "pct_over_60d": 0.0,
   "pct_junior": 0.0,
   "pct_english": 100.0,
   "pct_agency": 0.0,
-  "snapshot_date": "2026-12-23T00:00:00.000"
+  "snapshot_date": "2026-12-24T00:00:00.000"
  }
 ]

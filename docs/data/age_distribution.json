@@ -2,19 +2,19 @@
  {
   "bucket": "0-7 days",
   "sort_key": 1,
-  "n_postings": 194,
-  "pct": 67.6
+  "n_postings": 116,
+  "pct": 40.4
  },
  {
   "bucket": "8-14 days",
   "sort_key": 2,
-  "n_postings": 68,
-  "pct": 23.7
+  "n_postings": 142,
+  "pct": 49.5
  },
  {
   "bucket": "15-30 days",
   "sort_key": 3,
-  "n_postings": 25,
-  "pct": 8.7
+  "n_postings": 29,
+  "pct": 10.1
  }
 ]

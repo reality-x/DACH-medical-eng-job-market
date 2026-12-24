@@ -1,11 +1,11 @@
 [
  {
-  "snapshot_date": "2026-12-23T00:00:00.000",
+  "snapshot_date": "2026-12-24T00:00:00.000",
   "live_postings": 287,
   "employers": 154,
-  "avg_age_days": 8.4,
-  "median_age_days": 7,
-  "pct_over_7d": 32.4,
+  "avg_age_days": 9.4,
+  "median_age_days": 8,
+  "pct_over_7d": 59.6,
   "pct_over_30d": 0.0,
   "pct_over_60d": 0.0,
   "pct_over_90d": 0.0,

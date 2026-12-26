@@ -41,11 +41,13 @@ CLINICAL_STAFF = (r"arzt\b|aerztin|physician|\bnurse\b|"
 
 MED_CTX = (r"medizintechn|medical device|medizinprodukt|\bmedtech\b|"
            r"med[\s\-]tech|medical technology|medical equipment|"
-           r"in[\s\-]vitro|\bivdr?\b|\bmdr\b|iso 13485|iec 62304|"
-           r"iec 60601|medizingeraet|medical imaging|"
+           r"biomedical|biomedizin|medical product|medical sales|"
+           r"in[\s\-]vitro|\bivdr?\b|\bmdr\b|iso 13485|iso 14971|"
+           r"iec 62304|iec 60601|medizingeraet|medical imaging|"
            r"diagnostics?\b|implant|orthopae?di|cardio|"
            r"chirurg|surgical|dental|healthineers|"
-           r"krankenhaustechn|klinik(technik|en)?\b|hospital")
+           r"krankenhaustechn|klinik(technik|en)?\b|hospital|"
+           r"\bhealthcare\b|gesundheitswesen|gesundheitsbranche")
 
 DH_CTX = (r"digital health|digitale gesundheit|e[\s\-]?health|"
           r"\bdiga\b|\bdipa\b|telemedi|telematik|health[\s\-]?tech|"
@@ -82,12 +84,14 @@ R_CLINICAL = (r"clinical affairs|clinical evaluation|klinische bewertung|"
               r"klinische pruefung|clinical investigation|"
               r"post[\s\-]?market|\bpms\b|marktueberwachung|"
               r"vigilan[cz]|medical writer|clinical (study|project) "
-              r"manager|clinical research|\bcra\b|clinical scientist")
+              r"manager|clinical research|\bcra\b|clinical scientist|"
+              r"clinical data\s*(analyst|manager|scientist|specialist|engineer)|"
+              r"klinische[rn]?\s*daten[\s\-]*(analyst|manager|spezialist)")
 
-# Generic quality titles, counted only with a medical-device signal.
+# Generic quality & risk titles, counted only with a medical-device signal.
 R_QUALITY = (r"quality|qualitaet|\bqm\b|\bqmb\b|\bqs\b|\bqa\b|\bcapa\b|"
              r"auditor|compliance|validier|validation|verification|"
-             r"verifizier")
+             r"verifizier|risiko[\s\-]?manag|risk[\s\-]?manag")
 
 # --- digital health --------------------------------------------------
 
@@ -97,7 +101,7 @@ R_HEALTH_IT = (r"\bhl7\b|\bfhir\b|\bdicom\b|\bihe\b|interoperab|"
                r"telematik|health it|healthcare it|gesundheits[\s\-]?it|"
                r"klinik[\s\-]?it|it[\s\-]im[\s\-]gesundheitswesen")
 
-R_PRODUCT = (r"product (manager|owner|lead|management)|produktmanag|"
+R_PRODUCT = (r"product\s*(manager|owner|lead|management)|produktmanag|"
              r"product marketing|portfolio manag|produktverantwort")
 
 R_ENGINEER_SW = (r"software|developer|entwickler|programmier|"
@@ -119,7 +123,9 @@ R_SALES = (r"sales|vertrieb|account manag|key account|aussendienst|"
            r"gebietsleit|area manager|territory|"
            r"business develop|medizinprodukteberater|"
            r"application specialist|applikationsspezialist|"
-           r"clinical specialist|produktspezialist|product specialist")
+           r"clinical\s+(application\s+|support\s+)?specialist|"
+           r"klinische[rn]?\s+spezialist|"
+           r"produktspezialist|product specialist")
 
 R_SERVICE = (r"service|techniker|technician|instandhalt|wartung|"
              r"field|medizintechniker|biomedizintechniker|"
@@ -181,6 +187,9 @@ def classify(title, description=""):
         return "ra specialist"
     if _has(R_CLINICAL, n):
         return "clinical affairs"
+    if _has(r"clinical\s+(application\s+|support\s+)?specialist|"
+            r"klinische[rn]?\s+spezialist", n):
+        return "medtech sales"
 
     med_t, dh_t = _has(MED_CTX, n), _has(DH_CTX, n)
     med_d, dh_d = _has(MED_CTX, d), _has(DH_CTX, d)
@@ -217,6 +226,10 @@ def classify(title, description=""):
             return "medtech production"
         if _has(R_RND, n):
             return "medtech r&d"
+        if _has(r"consult|berater", n):
+            return "digital health consulting"
+    if _has(r"(consult|berater)\w*.*\bhealth\b|\bhealth\b.*(consult|berater)", n):
+        return "digital health consulting"
     return "other"
 
 

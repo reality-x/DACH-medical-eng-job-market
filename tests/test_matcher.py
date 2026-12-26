@@ -25,6 +25,7 @@ def test_german_practices():
     txt = ("Erstellung der technischen Dokumentation und klinischen "
            "Bewertung, Risikomanagement")
     assert {"tech_doc", "clinical_eval", "risk_mgmt"} <= set(extract(txt))
+    assert "risk_mgmt" in extract("Erfahrung im Risiko Management (ISO 14971)")
 
 
 def test_health_it():

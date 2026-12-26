@@ -59,7 +59,7 @@ SKILLS = {
 
  # --- regulatory and quality practices -----------------------------
  "risk_mgmt":  {"cat": "practice",   "aliases": [
-                    r"risk management", r"risikomanagement",
+                    r"risk[\s\-]?management", r"risiko[\s\-]?management",
                     r"risikoanalyse", r"risk analysis", r"\bfmea\b"]},
  "tech_doc":   {"cat": "practice",   "aliases": [
                     r"technical documentation",

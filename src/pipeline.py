@@ -52,16 +52,20 @@ COUNTRIES = [c.strip() for c in
 # Searches, as label -> Adzuna keyword parameters. "what" needs every
 # word; "what_or" needs any one of them, so several small searches share
 # one call. They are deliberately broad: classify.py decides what is in
-# scope. 8 searches x 2 countries = 16 calls for page 1 of everything.
+# scope. 12 searches x 2 countries = 24 calls for page 1 of everything.
 QUERIES = {
-    "regulatory affairs": {"what": "regulatory affairs"},
-    "medical device":     {"what": "medical device"},
-    "medizintechnik":     {"what": "medizintechnik"},
-    "medizinprodukte":    {"what": "medizinprodukte"},
-    "qualitaetsmanagement": {"what": "qualitätsmanagement medizinprodukte"},
-    "digital health":     {"what": "digital health"},
-    "health it terms":    {"what_or": "ehealth diga telemedizin fhir hl7"},
-    "ra standards":       {"what_or": "13485 14971 62304 ivdr prrc"},
+    "regulatory affairs":     {"what": "regulatory affairs"},
+    "medical device":         {"what": "medical device"},
+    "medizintechnik":         {"what": "medizintechnik"},
+    "medizinprodukte":        {"what": "medizinprodukte"},
+    "qualitaetsmanagement":   {"what": "qualitätsmanagement medizinprodukte"},
+    "digital health":         {"what": "digital health"},
+    "health it terms":        {"what_or": "ehealth diga telemedizin fhir hl7"},
+    "ra standards":           {"what_or": "13485 14971 62304 ivdr prrc risikomanagement"},
+    "biomedical engineering": {"what_or": "biomedical biomedizintechnik"},
+    "clinical roles":         {"what": "clinical", "what_or": "affairs specialist data analyst"},
+    "medtech product sales":  {"what": "medical", "what_or": "product specialist sales engineer service quality account"},
+    "healthcare roles":       {"what": "healthcare", "what_or": "product management consultant consulting"},
 }
 ROLES = list(QUERIES)
 

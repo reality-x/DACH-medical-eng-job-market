@@ -5,7 +5,7 @@ name: pipeline
 #
 # The fetched postings are stored in state/postings_snapshot.json.
 #   - Manual run (Actions -> pipeline -> Run workflow): default budget 25
-#     calls refreshes the snapshot (8 searches x 2 countries = 16 calls
+#     calls refreshes the snapshot (12 searches x 2 countries = 24 calls
 #     for page 1, the rest goes to page 2).
 #   - Daily schedule: budget comes from the repo variable
 #     DAILY_CALL_BUDGET (default 0 = rebuild from the stored snapshot,

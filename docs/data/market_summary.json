@@ -1,15 +1,15 @@
 [
  {
   "snapshot_date": "2026-12-26T00:00:00.000",
-  "live_postings": 287,
-  "employers": 154,
-  "avg_age_days": 11.4,
-  "median_age_days": 10,
-  "pct_over_7d": 100.0,
+  "live_postings": 176,
+  "employers": 104,
+  "avg_age_days": 2.3,
+  "median_age_days": 1,
+  "pct_over_7d": 8.5,
   "pct_over_30d": 0.0,
   "pct_over_60d": 0.0,
   "pct_over_90d": 0.0,
-  "pct_agency": 2.4,
-  "pct_english": 23.3
+  "pct_agency": 3.4,
+  "pct_english": 30.1
  }
 ]

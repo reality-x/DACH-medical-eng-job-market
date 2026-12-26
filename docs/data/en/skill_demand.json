@@ -2,33 +2,73 @@
  {
   "skill": "validation",
   "skill_category": "practice",
-  "n_postings": 2,
-  "pct_postings": 3.0,
-  "avg_age_days": 13.5,
-  "snapshot_date": "2026-12-26T00:00:00.000"
- },
- {
-  "skill": "samd",
-  "skill_category": "health_it",
-  "n_postings": 1,
-  "pct_postings": 1.5,
-  "avg_age_days": 16.0,
-  "snapshot_date": "2026-12-26T00:00:00.000"
- },
- {
-  "skill": "audits",
-  "skill_category": "practice",
-  "n_postings": 1,
-  "pct_postings": 1.5,
-  "avg_age_days": 14.0,
+  "n_postings": 4,
+  "pct_postings": 7.5,
+  "avg_age_days": 2.5,
   "snapshot_date": "2026-12-26T00:00:00.000"
  },
  {
   "skill": "vigilance",
   "skill_category": "practice",
+  "n_postings": 2,
+  "pct_postings": 3.8,
+  "avg_age_days": 1.0,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "pms",
+  "skill_category": "practice",
+  "n_postings": 2,
+  "pct_postings": 3.8,
+  "avg_age_days": 1.5,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "design_control",
+  "skill_category": "practice",
+  "n_postings": 2,
+  "pct_postings": 3.8,
+  "avg_age_days": 3.0,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "reimbursement",
+  "skill_category": "practice",
   "n_postings": 1,
-  "pct_postings": 1.5,
-  "avg_age_days": 14.0,
+  "pct_postings": 1.9,
+  "avg_age_days": 1.0,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "clinical_eval",
+  "skill_category": "practice",
+  "n_postings": 1,
+  "pct_postings": 1.9,
+  "avg_age_days": 7.0,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "gmp",
+  "skill_category": "regulation",
+  "n_postings": 1,
+  "pct_postings": 1.9,
+  "avg_age_days": 1.0,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "tech_doc",
+  "skill_category": "practice",
+  "n_postings": 1,
+  "pct_postings": 1.9,
+  "avg_age_days": 1.0,
+  "snapshot_date": "2026-12-26T00:00:00.000"
+ },
+ {
+  "skill": "capa",
+  "skill_category": "practice",
+  "n_postings": 1,
+  "pct_postings": 1.9,
+  "avg_age_days": 5.0,
   "snapshot_date": "2026-12-26T00:00:00.000"
  }
 ]

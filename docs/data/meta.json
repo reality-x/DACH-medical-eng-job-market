@@ -1,23 +1,23 @@
 {
  "updated": "2026-12-26",
- "live_postings": 287,
- "employers": 154,
- "avg_age_days": 11.4,
- "median_age_days": 10.0,
+ "live_postings": 176,
+ "employers": 104,
+ "avg_age_days": 2.3,
+ "median_age_days": 1.0,
  "pct_over_60d": 0.0,
- "quarantined": 5,
- "quarantine_rate": 0.0171,
- "postings_published": 287,
- "desc_truncated_pct": 96.9,
- "api_calls": 0,
+ "quarantined": 14,
+ "quarantine_rate": 0.0737,
+ "postings_published": 176,
+ "desc_truncated_pct": 99.4,
+ "api_calls": 25,
  "countries": [
   "ch",
   "de"
  ],
- "snapshot_updated": "2026-12-17",
+ "snapshot_updated": "2026-12-26",
  "role_groups": {
-  "regulatory": 71,
-  "medtech": 174,
-  "digital health": 42
+  "regulatory": 31,
+  "medtech": 110,
+  "digital health": 35
  }
 }

@@ -1,58 +1,42 @@
 [
  {
-  "company": "Johnson & Johnson",
-  "is_agency": false,
-  "n_postings": 6,
-  "avg_age_days": 16.5,
-  "oldest_days": 21,
-  "pct_over_60d": 0.0
- },
- {
-  "company": "DR. WITTMANN GmbH & Co. KG",
-  "is_agency": false,
-  "n_postings": 7,
-  "avg_age_days": 15.1,
-  "oldest_days": 16,
-  "pct_over_60d": 0.0
- },
- {
   "company": "Job-Room",
   "is_agency": false,
-  "n_postings": 26,
-  "avg_age_days": 12.9,
-  "oldest_days": 22,
+  "n_postings": 19,
+  "avg_age_days": 4.8,
+  "oldest_days": 13,
   "pct_over_60d": 0.0
  },
  {
-  "company": "Brainlab",
+  "company": "Johnson & Johnson",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 12.6,
-  "oldest_days": 22,
+  "avg_age_days": 4.2,
+  "oldest_days": 9,
   "pct_over_60d": 0.0
  },
  {
-  "company": "Pentracor Healthcare Technology GmbH",
-  "is_agency": false,
-  "n_postings": 7,
-  "avg_age_days": 10.0,
-  "oldest_days": 10,
-  "pct_over_60d": 0.0
- },
- {
-  "company": "Siemens Healthineers",
+  "company": "Johnson and Johnson",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 10.0,
-  "oldest_days": 10,
+  "avg_age_days": 3.4,
+  "oldest_days": 5,
   "pct_over_60d": 0.0
  },
  {
-  "company": "HELLER MEDIZINTECHNIK GmbH & Co. KG",
+  "company": "Barmherzige Brüder Krankenhaus München",
   "is_agency": false,
-  "n_postings": 27,
-  "avg_age_days": 9.9,
-  "oldest_days": 10,
+  "n_postings": 5,
+  "avg_age_days": 2.8,
+  "oldest_days": 3,
+  "pct_over_60d": 0.0
+ },
+ {
+  "company": "Abbott",
+  "is_agency": false,
+  "n_postings": 8,
+  "avg_age_days": 1.8,
+  "oldest_days": 7,
   "pct_over_60d": 0.0
  }
 ]

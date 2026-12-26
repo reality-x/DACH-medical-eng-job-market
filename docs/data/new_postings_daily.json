@@ -1318,6 +1318,13 @@
  {
   "created_date": "2026-12-17T00:00:00.000",
   "country": "ch",
+  "role_family": "digital health consulting",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-17T00:00:00.000",
+  "country": "ch",
   "role_family": "health it",
   "seniority": "mid",
   "n": 1
@@ -1433,5 +1440,502 @@
   "role_family": "ra specialist",
   "seniority": "mid",
   "n": 6
+ },
+ {
+  "created_date": "2026-12-18T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health product",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-18T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-18T00:00:00.000",
+  "country": "ch",
+  "role_family": "ra manager",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-18T00:00:00.000",
+  "country": "ch",
+  "role_family": "ra specialist",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-19T00:00:00.000",
+  "country": "ch",
+  "role_family": "clinical affairs",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-19T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-20T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health engineer",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-20T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-20T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-20T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-21T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health consulting",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-21T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech product",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-21T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech production",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-21T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-21T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-21T00:00:00.000",
+  "country": "ch",
+  "role_family": "quality management",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-22T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health consulting",
+  "seniority": "junior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-22T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech production",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-22T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-22T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech software",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-22T00:00:00.000",
+  "country": "de",
+  "role_family": "quality management",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health engineer",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech production",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech software",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "ch",
+  "role_family": "ra manager",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "de",
+  "role_family": "digital health consulting",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-23T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 5
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health consulting",
+  "seniority": "junior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health engineer",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech production",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 5
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "ch",
+  "role_family": "quality management",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "ch",
+  "role_family": "ra manager",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "clinical affairs",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "digital health consulting",
+  "seniority": "mid",
+  "n": 5
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 4
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech software",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-24T00:00:00.000",
+  "country": "de",
+  "role_family": "qa / ra",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech production",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "ch",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "ch",
+  "role_family": "quality management",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "clinical affairs",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "digital health consulting",
+  "seniority": "mid",
+  "n": 6
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "digital health engineer",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech r&d",
+  "seniority": "junior",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 5
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech software",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "qa / ra",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "quality management",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-25T00:00:00.000",
+  "country": "de",
+  "role_family": "ra manager",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health engineer",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "ch",
+  "role_family": "digital health product",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "digital health consulting",
+  "seniority": "mid",
+  "n": 4
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "digital health engineer",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "health it",
+  "seniority": "mid",
+  "n": 1
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech product",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech production",
+  "seniority": "mid",
+  "n": 4
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech r&d",
+  "seniority": "mid",
+  "n": 10
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech sales",
+  "seniority": "mid",
+  "n": 9
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech service",
+  "seniority": "mid",
+  "n": 8
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "medtech software",
+  "seniority": "mid",
+  "n": 3
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "quality management",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "ra manager",
+  "seniority": "mid",
+  "n": 2
+ },
+ {
+  "created_date": "2026-12-26T00:00:00.000",
+  "country": "de",
+  "role_family": "ra specialist",
+  "seniority": "mid",
+  "n": 2
  }
 ]

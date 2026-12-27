@@ -3262,5 +3262,299 @@
   "metric": "ra_share_of_market",
   "dimension": "all",
   "value": 14.6
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "live_postings",
+  "dimension": "all",
+  "value": 123.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "avg_age_days",
+  "dimension": "all",
+  "value": 2.9
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "pct_over_60d",
+  "dimension": "all",
+  "value": 0.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "sap",
+  "value": 3.3
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "mdr",
+  "value": 2.4
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "ivdr",
+  "value": 1.6
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "submissions",
+  "value": 1.6
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "validation",
+  "value": 1.6
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "iso14971",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "risk_mgmt",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "python",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "diga",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "fda",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "gmp",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "skill_pct",
+  "dimension": "iso13485",
+  "value": 0.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "clinical affairs",
+  "value": 2.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "clinical affairs",
+  "value": 2.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "digital health consulting",
+  "value": 13.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "digital health consulting",
+  "value": 4.2
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "digital health engineer",
+  "value": 1.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "digital health engineer",
+  "value": 2.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "health it",
+  "value": 3.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "health it",
+  "value": 4.3
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "medtech product",
+  "value": 4.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "medtech product",
+  "value": 2.3
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "medtech production",
+  "value": 13.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "medtech production",
+  "value": 4.2
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "medtech r&d",
+  "value": 22.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "medtech r&d",
+  "value": 2.2
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "medtech sales",
+  "value": 22.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "medtech sales",
+  "value": 2.4
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "medtech service",
+  "value": 21.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "medtech service",
+  "value": 2.5
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "medtech software",
+  "value": 6.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "medtech software",
+  "value": 2.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "qa / ra",
+  "value": 1.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "qa / ra",
+  "value": 15.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "quality management",
+  "value": 6.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "quality management",
+  "value": 2.2
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "ra manager",
+  "value": 6.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "ra manager",
+  "value": 3.8
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_count",
+  "dimension": "ra specialist",
+  "value": 3.0
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "role_avg_age_days",
+  "dimension": "ra specialist",
+  "value": 3.3
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "ra_family_pct",
+  "dimension": "ra manager",
+  "value": 33.3
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "ra_family_pct",
+  "dimension": "quality management",
+  "value": 33.3
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "ra_family_pct",
+  "dimension": "ra specialist",
+  "value": 16.7
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "ra_family_pct",
+  "dimension": "clinical affairs",
+  "value": 11.1
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "ra_family_pct",
+  "dimension": "qa / ra",
+  "value": 5.6
+ },
+ {
+  "snapshot_date": "2026-12-27T00:00:00.000",
+  "metric": "ra_share_of_market",
+  "dimension": "all",
+  "value": 14.6
  }
 ]

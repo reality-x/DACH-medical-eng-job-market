@@ -4,71 +4,71 @@
   "skill_category": "practice",
   "n_postings": 4,
   "pct_postings": 7.5,
-  "avg_age_days": 3.5,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 4.5,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "vigilance",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 3.8,
-  "avg_age_days": 2.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 3.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "pms",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 3.8,
-  "avg_age_days": 2.5,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 3.5,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "design_control",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 3.8,
-  "avg_age_days": 4.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 5.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "reimbursement",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 1.9,
-  "avg_age_days": 2.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 3.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "clinical_eval",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 1.9,
-  "avg_age_days": 8.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 9.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "gmp",
   "skill_category": "regulation",
   "n_postings": 1,
   "pct_postings": 1.9,
-  "avg_age_days": 2.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 3.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "tech_doc",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 1.9,
-  "avg_age_days": 2.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 3.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  },
  {
   "skill": "capa",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 1.9,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-27T00:00:00.000"
+  "avg_age_days": 7.0,
+  "snapshot_date": "2026-12-28T00:00:00.000"
  }
 ]

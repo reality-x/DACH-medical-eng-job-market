@@ -3,40 +3,40 @@
   "company": "Job-Room",
   "is_agency": false,
   "n_postings": 19,
-  "avg_age_days": 8.8,
-  "oldest_days": 17,
+  "avg_age_days": 9.8,
+  "oldest_days": 18,
   "pct_over_60d": 0.0
  },
  {
   "company": "Johnson & Johnson",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 8.2,
-  "oldest_days": 13,
+  "avg_age_days": 9.2,
+  "oldest_days": 14,
   "pct_over_60d": 0.0
  },
  {
   "company": "Johnson and Johnson",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 7.4,
-  "oldest_days": 9,
+  "avg_age_days": 8.4,
+  "oldest_days": 10,
   "pct_over_60d": 0.0
  },
  {
   "company": "Barmherzige Brüder Krankenhaus München",
   "is_agency": false,
   "n_postings": 5,
-  "avg_age_days": 6.8,
-  "oldest_days": 7,
+  "avg_age_days": 7.8,
+  "oldest_days": 8,
   "pct_over_60d": 0.0
  },
  {
   "company": "Abbott",
   "is_agency": false,
   "n_postings": 8,
-  "avg_age_days": 5.8,
-  "oldest_days": 11,
+  "avg_age_days": 6.8,
+  "oldest_days": 12,
   "pct_over_60d": 0.0
  }
 ]

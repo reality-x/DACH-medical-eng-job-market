@@ -4,151 +4,151 @@
   "skill_category": "practice",
   "n_postings": 6,
   "pct_postings": 3.4,
-  "avg_age_days": 7.5,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 8.5,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "sap",
   "skill_category": "tool",
   "n_postings": 4,
   "pct_postings": 2.3,
-  "avg_age_days": 5.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 6.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "mdr",
   "skill_category": "regulation",
   "n_postings": 3,
   "pct_postings": 1.7,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 7.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "vigilance",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 1.1,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 7.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "pms",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 1.1,
-  "avg_age_days": 6.5,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 7.5,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "ivdr",
   "skill_category": "regulation",
   "n_postings": 2,
   "pct_postings": 1.1,
-  "avg_age_days": 5.5,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 6.5,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "submissions",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 1.1,
-  "avg_age_days": 5.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 6.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "design_control",
   "skill_category": "practice",
   "n_postings": 2,
   "pct_postings": 1.1,
-  "avg_age_days": 8.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 9.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "gmp",
   "skill_category": "regulation",
   "n_postings": 2,
   "pct_postings": 1.1,
-  "avg_age_days": 6.5,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 7.5,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "iso14971",
   "skill_category": "standard",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 5.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 6.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "risk_mgmt",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 5.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 6.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "python",
   "skill_category": "tool",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 7.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 8.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "diga",
   "skill_category": "regulation",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 5.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 6.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "reimbursement",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 7.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "clinical_eval",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 12.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 13.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "tech_doc",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 6.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 7.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "capa",
   "skill_category": "practice",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 10.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 11.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "fda",
   "skill_category": "regulation",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 7.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 8.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  },
  {
   "skill": "iso13485",
   "skill_category": "standard",
   "n_postings": 1,
   "pct_postings": 0.6,
-  "avg_age_days": 7.0,
-  "snapshot_date": "2026-12-31T00:00:00.000"
+  "avg_age_days": 8.0,
+  "snapshot_date": "2027-01-01T00:00:00.000"
  }
 ]

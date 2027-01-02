@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "live_postings": 176,
  "employers": 104,
- "avg_age_days": 8.3,
- "median_age_days": 7.0,
+ "avg_age_days": 9.3,
+ "median_age_days": 8.0,
  "pct_over_60d": 0.0,
  "quarantined": 14,
  "quarantine_rate": 0.0737,
